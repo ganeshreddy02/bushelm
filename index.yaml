@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  ganesh:
+  - apiVersion: v2
+    appVersion: bus
+    created: "2026-03-11T10:14:30.384207154Z"
+    description: A Helm chart for Kubernetes
+    digest: a67903e2e86a35d406cd2d90793167899fd02d2128e77d5ce6a4ce908904424e
+    name: ganesh
+    type: application
+    urls:
+    - ganesh-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-11T10:14:30.383776948Z"
